@@ -28,6 +28,12 @@ CompressionBenchmark.compressSmallFile        deflate  thrpt  200  12880,123 ± 
 CompressionBenchmark.compressSmallFile     lz4-framed  thrpt  200   2384,789 ±  48,035  ops/s
 ```
 
+Updated lz4 for Compress [1cdc162](https://github.com/apache/commons-compress/commit/1cdc1622ccc608487014a7f10d43d5784ce60037):
+
+```
+CompressionBenchmark.compressSmallFile  lz4-framed  thrpt  200  2381,332 ± 16,986  ops/s
+```
+
 # Decompression
 
 Running 
@@ -56,4 +62,10 @@ DecompressionBenchmark.decompressSmallFile           lzma  thrpt  200      77,71
 DecompressionBenchmark.decompressSmallFile  snappy-framed  thrpt  200   17559,706 ±   53,145  ops/s
 DecompressionBenchmark.decompressSmallFile        deflate  thrpt  200  142193,357 ± 1954,500  ops/s
 DecompressionBenchmark.decompressSmallFile     lz4-framed  thrpt  200    4679,107 ±   44,743  ops/s
+```
+
+Updated lz4 for Compress [1cdc162](https://github.com/apache/commons-compress/commit/1cdc1622ccc608487014a7f10d43d5784ce60037):
+
+```
+DecompressionBenchmark.decompressSmallFile  lz4-framed  thrpt  200  4662,563 ± 47,335  ops/s
 ```
