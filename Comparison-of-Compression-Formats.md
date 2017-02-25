@@ -1,10 +1,12 @@
+# Compression
+
 Running 
 
 ```
 java -jar target/benchmarks.jar CompressionBenchmark.compressSmallFile -pformat=bzip2,gz,xz,lzma,snappy-framed,deflate,lz4-framed
 ```
 
-with Benchmark Code f42add4, Apache Commons Compress 7b5816d, java 
+with Benchmark Code [f42add4](https://github.com/bodewig/commons-compress-benchmarks/commit/f42add46bba7aa87ba2511dec37bdc7130288740), Apache Commons Compress [7b5816d](https://github.com/apache/commons-compress/commit/7b5816d968d05236821832aecb071e891627ea4e), java 
 
 ```
 $ java -fullversion
@@ -24,4 +26,34 @@ CompressionBenchmark.compressSmallFile           lzma  thrpt  200     76,961 ± 
 CompressionBenchmark.compressSmallFile  snappy-framed  thrpt  200   4999,807 ±  82,572  ops/s
 CompressionBenchmark.compressSmallFile        deflate  thrpt  200  12880,123 ± 188,352  ops/s
 CompressionBenchmark.compressSmallFile     lz4-framed  thrpt  200   2384,789 ±  48,035  ops/s
+```
+
+# Decompression
+
+Running 
+
+```
+java -jar target/benchmarks.jar DecompressionBenchmark.decompressSmallFile -pformat=bzip2,gz,xz,lzma,snappy-framed,deflate,lz4-framed
+```
+
+with Benchmark Code [1160be9](https://github.com/bodewig/commons-compress-benchmarks/commit/1160be90d413bac8853fa0c301d4955e0cdcd148), Apache Commons Compress [7b5816d](https://github.com/apache/commons-compress/commit/7b5816d968d05236821832aecb071e891627ea4e), java 
+
+```
+$ java -fullversion
+java full version "1.8.0_121-b13"
+```
+
+on Stefan's notebook.
+
+```
+# Run complete. Total time: 01:03:20
+
+Benchmark                                        (format)   Mode  Cnt       Score      Error  Units
+DecompressionBenchmark.decompressSmallFile          bzip2  thrpt  200     627,729 ±    4,287  ops/s
+DecompressionBenchmark.decompressSmallFile             gz  thrpt  200  135585,871 ± 2741,445  ops/s
+DecompressionBenchmark.decompressSmallFile             xz  thrpt  200      78,335 ±    0,242  ops/s
+DecompressionBenchmark.decompressSmallFile           lzma  thrpt  200      77,715 ±    0,468  ops/s
+DecompressionBenchmark.decompressSmallFile  snappy-framed  thrpt  200   17559,706 ±   53,145  ops/s
+DecompressionBenchmark.decompressSmallFile        deflate  thrpt  200  142193,357 ± 1954,500  ops/s
+DecompressionBenchmark.decompressSmallFile     lz4-framed  thrpt  200    4679,107 ±   44,743  ops/s
 ```
