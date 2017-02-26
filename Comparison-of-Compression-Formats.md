@@ -23,10 +23,10 @@ CompressionBenchmark.compressSmallFile                              bzip2  thrpt
 CompressionBenchmark.compressSmallFile                                 gz  thrpt  200   14351,058 ±  125,505  ops/s
 CompressionBenchmark.compressSmallFile                                 xz  thrpt  200      77,838 ±    0,476  ops/s
 CompressionBenchmark.compressSmallFile                               lzma  thrpt  200      79,059 ±    0,703  ops/s
-CompressionBenchmark.compressSmallFile                      snappy-framed  thrpt  200    4911,070 ±   96,385  ops/s
 CompressionBenchmark.compressSmallFile                            deflate  thrpt  200   13279,939 ±  114,770  ops/s
 CompressionBenchmark.compressSmallFile                         lz4-framed  thrpt  200    2453,730 ±   37,910  ops/s
 CompressionBenchmark.compressSmallFile                          lz4-block  thrpt  200    3686,529 ±   68,325  ops/s
+CompressionBenchmark.compressSmallFile                      snappy-framed  thrpt  200    4911,070 ±   96,385  ops/s
 snappy.RawSnappyCompressionBenchmark.compressSmallFile                N/A  thrpt  200    5456,936 ±   98,065  ops/s
 ```
 
@@ -38,9 +38,10 @@ DecompressionBenchmark.decompressSmallFile                          bzip2  thrpt
 DecompressionBenchmark.decompressSmallFile                             gz  thrpt  200  145961,344 ± 2158,094  ops/s
 DecompressionBenchmark.decompressSmallFile                             xz  thrpt  200      78,362 ±    2,138  ops/s
 DecompressionBenchmark.decompressSmallFile                           lzma  thrpt  200      77,956 ±    1,686  ops/s
-DecompressionBenchmark.decompressSmallFile                  snappy-framed  thrpt  200   17990,404 ±  169,259  ops/s
 DecompressionBenchmark.decompressSmallFile                        deflate  thrpt  200  149659,902 ± 2460,734  ops/s
 DecompressionBenchmark.decompressSmallFile                     lz4-framed  thrpt  200    5044,606 ±   59,667  ops/s
+DecompressionBenchmark.decompressSmallFile                      lz4-block  thrpt  200   12534,194 ±  278,787  ops/s
+DecompressionBenchmark.decompressSmallFile                  snappy-framed  thrpt  200   17990,404 ±  169,259  ops/s
 snappy.RawSnappyDecompressionBenchmark.decompressSmallFile            N/A  thrpt  200   17508,908 ±  172,211  ops/s
 ```
 
