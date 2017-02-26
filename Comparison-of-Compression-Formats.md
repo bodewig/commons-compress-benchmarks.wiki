@@ -35,6 +35,12 @@ CompressionBenchmark.compressSmallFile  lz4-framed  thrpt  200  2381,332 ± 16,9
 CompressionBenchmark.compressSmallFile   lz4-block  thrpt  200  3711,544 ± 66,422  ops/s
 ```
 
+Using benchmark [71b4268](https://github.com/bodewig/commons-compress-benchmarks/commit/71b42683cb7681b2ae84a05b47209c5636ef342e) for raw snappy:
+
+```
+RawSnappyCompressionBenchmark.compressSmallFile  thrpt  200  5482,130 ± 82,736  ops/s
+```
+
 # Decompression
 
 Running 
@@ -70,4 +76,10 @@ Updated lz4 for Compress [1cdc162](https://github.com/apache/commons-compress/co
 ```
 DecompressionBenchmark.decompressSmallFile  lz4-framed  thrpt  200   4662,563 ±  47,335  ops/s
 DecompressionBenchmark.decompressSmallFile   lz4-block  thrpt  200  12703,480 ± 134,920  ops/s
+```
+
+Using benchmark [71b4268](https://github.com/bodewig/commons-compress-benchmarks/commit/71b42683cb7681b2ae84a05b47209c5636ef342e) for raw snappy:
+
+```
+RawSnappyDecompressionBenchmark.decompressSmallFile  thrpt  200  17678,263 ± 233,396  ops/s
 ```
