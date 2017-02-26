@@ -26,6 +26,7 @@ CompressionBenchmark.compressSmallFile                               lzma  thrpt
 CompressionBenchmark.compressSmallFile                      snappy-framed  thrpt  200    4911,070 ±   96,385  ops/s
 CompressionBenchmark.compressSmallFile                            deflate  thrpt  200   13279,939 ±  114,770  ops/s
 CompressionBenchmark.compressSmallFile                         lz4-framed  thrpt  200    2453,730 ±   37,910  ops/s
+CompressionBenchmark.compressSmallFile                          lz4-block  thrpt  200    3686,529 ±   68,325  ops/s
 snappy.RawSnappyCompressionBenchmark.compressSmallFile                N/A  thrpt  200    5456,936 ±   98,065  ops/s
 ```
 
