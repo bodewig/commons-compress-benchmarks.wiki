@@ -32,6 +32,7 @@ Updated lz4 for Compress [1cdc162](https://github.com/apache/commons-compress/co
 
 ```
 CompressionBenchmark.compressSmallFile  lz4-framed  thrpt  200  2381,332 ± 16,986  ops/s
+CompressionBenchmark.compressSmallFile   lz4-block  thrpt  200  3711,544 ± 66,422  ops/s
 ```
 
 # Decompression
@@ -67,5 +68,6 @@ DecompressionBenchmark.decompressSmallFile     lz4-framed  thrpt  200    4679,10
 Updated lz4 for Compress [1cdc162](https://github.com/apache/commons-compress/commit/1cdc1622ccc608487014a7f10d43d5784ce60037):
 
 ```
-DecompressionBenchmark.decompressSmallFile  lz4-framed  thrpt  200  4662,563 ± 47,335  ops/s
+DecompressionBenchmark.decompressSmallFile  lz4-framed  thrpt  200   4662,563 ±  47,335  ops/s
+DecompressionBenchmark.decompressSmallFile   lz4-block  thrpt  200  12703,480 ± 134,920  ops/s
 ```
