@@ -3,7 +3,8 @@
 Running
 
 ```
-java -jar target/benchmarks.jar compressSmall -pformat=bzip2,gz,xz,lzma,snappy-framed,deflate,lz4-framed,lz4-block
+java -jar target/benchmarks.jar compressSmall -pformat=bzip2,gz,xz,lzma,deflate,lz4-framed,lz4-block,snappy-framed
+java -jar target/benchmarks.jar compressBig -pformat=bzip2,gz,xz,lzma,deflate,lz4-framed,lz4-block,snappy-framed
 ```
 
 with Benchmark Code [71b4268](https://github.com/bodewig/commons-compress-benchmarks/commit/71b42683cb7681b2ae84a05b47209c5636ef342e), Apache Commons Compress [1cdc162](https://github.com/apache/commons-compress/commit/1cdc1622ccc608487014a7f10d43d5784ce60037), java 
