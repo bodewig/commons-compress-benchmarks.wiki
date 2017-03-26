@@ -47,6 +47,9 @@ Benchmark                                           (config)   Mode  Cnt      Sc
 RawSnappyCompressionBenchmark.compressSmallFile        speed  thrpt  200  11996,224 ± 149,387  ops/s
 RawSnappyCompressionBenchmark.compressSmallFile      default  thrpt  200  10639,349 ± 168,984  ops/s
 RawSnappyCompressionBenchmark.compressSmallFile  compression  thrpt  200   5222,317 ± 136,019  ops/s
+BlockLZ4CompressionBenchmark.compressSmallFile         speed  thrpt  200   4774,052 ±  98,044  ops/s
+BlockLZ4CompressionBenchmark.compressSmallFile       default  thrpt  200   3595,199 ±  56,205  ops/s
+BlockLZ4CompressionBenchmark.compressSmallFile   compression  thrpt  200   3451,820 ±  77,840  ops/s
 ```
 
 ## Decompression
