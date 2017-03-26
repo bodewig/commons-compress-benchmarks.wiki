@@ -26,9 +26,26 @@ CompressionBenchmark.compressSmallFile                                 xz  thrpt
 CompressionBenchmark.compressSmallFile                               lzma  thrpt  200      79,059 ±    0,703  ops/s
 CompressionBenchmark.compressSmallFile                            deflate  thrpt  200   13279,939 ±  114,770  ops/s
 CompressionBenchmark.compressSmallFile                         lz4-framed  thrpt  200    2453,730 ±   37,910  ops/s
-CompressionBenchmark.compressSmallFile                          lz4-block  thrpt  200    3686,529 ±   68,325  ops/s
 CompressionBenchmark.compressSmallFile                      snappy-framed  thrpt  200    4911,070 ±   96,385  ops/s
-snappy.RawSnappyCompressionBenchmark.compressSmallFile                N/A  thrpt  200    5456,936 ±   98,065  ops/s
+```
+
+### Snappy / LZ4
+
+Using the configuration options introduced to Commons Compress with [043f42b](https://github.com/apache/commons-compress/commit/043f42b65d9c67fd064d2ba638b246389ad3a26d) I've added 
+
+Running
+
+```
+java -jar target/benchmarks.jar RawSnappyCompressionBenchmark.compressSmall -pconfig=speed,default,compression
+```
+
+I get
+
+```
+Benchmark                                           (config)   Mode  Cnt      Score     Error  Units
+RawSnappyCompressionBenchmark.compressSmallFile        speed  thrpt  200  11996,224 ± 149,387  ops/s
+RawSnappyCompressionBenchmark.compressSmallFile      default  thrpt  200  10639,349 ± 168,984  ops/s
+RawSnappyCompressionBenchmark.compressSmallFile  compression  thrpt  200   5222,317 ± 136,019  ops/s
 ```
 
 ## Decompression
