@@ -31,12 +31,13 @@ CompressionBenchmark.compressSmallFile                      snappy-framed  thrpt
 
 ### Snappy / LZ4
 
-Using the configuration options introduced to Commons Compress with [043f42b](https://github.com/apache/commons-compress/commit/043f42b65d9c67fd064d2ba638b246389ad3a26d) I've added 
+Using the configuration options introduced to Commons Compress with [043f42b](https://github.com/apache/commons-compress/commit/043f42b65d9c67fd064d2ba638b246389ad3a26d) I've added [53c6332](https://github.com/bodewig/commons-compress-benchmarks/commit/53c6332bc23cdae64e0275db8d3a21c48bdba3d6)
 
 Running
 
 ```
 java -jar target/benchmarks.jar RawSnappyCompressionBenchmark.compressSmall -pconfig=speed,default,compression
+java -jar target/benchmarks.jar BlockLZ4CompressionBenchmark.compressSmall -pconfig=speed,default,compression
 ```
 
 I get
