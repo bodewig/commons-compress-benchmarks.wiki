@@ -15,9 +15,12 @@ java full version "1.8.0_121-b13"
 
 on Stefan's notebook.
 
+`small` is a 10k tar file that is also used for Apache Commons Compress unit tests, `big` is the tarball of Apache Commons Compress (the tar archive, not the compressed one). Note the tarball will get downloaded during the first warmup iteration of each fork so the first iteration may be very slow.
+
 ## Compression
 
-```
+```Benchmark                                                        (format)   Mode  Cnt       Score      Error  Units
+
 Benchmark                                                      (config)       (format)   Mode  Cnt       Score      Error  Units
 CompressionBenchmark.compressSmallFile                              N/A          bzip2  thrpt  100     545,500 ±    7,288  ops/s
 CompressionBenchmark.compressSmallFile                              N/A             gz  thrpt  100   13618,143 ±  422,870  ops/s
