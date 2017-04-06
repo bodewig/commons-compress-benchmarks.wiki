@@ -7,7 +7,7 @@ java -jar target/benchmarks.jar compressSmall -pformat=bzip2,gz,xz,lzma,deflate,
 java -jar target/benchmarks.jar compressBig -pformat=bzip2,gz,xz,lzma,deflate,lz4-framed,snappy-framed -pconfig=speed,default,compression -i10 -wi 10
 ```
 
-with Benchmark Code [cfc866f](https://github.com/bodewig/commons-compress-benchmarks/commit/cfc866fb331d0b16b5eae68fe0e40a17ac6f3659), Apache Commons Compress [f7e0a4a](https://github.com/apache/commons-compress/commit/f7e0a4a0212424edd1765d1abe66772af069dafb), java 
+with Benchmark Code [cfc866f](https://github.com/bodewig/commons-compress-benchmarks/commit/cfc866fb331d0b16b5eae68fe0e40a17ac6f3659), Apache Commons Compress [5ce60be](https://github.com/apache/commons-compress/commit/5ce60be9d55c62b72262680249ad933850aaa064), java 
 
 ```
 $ java -fullversion
@@ -76,6 +76,7 @@ DecompressionBenchmark.decompressBiggerFile                          N/A        
 DecompressionBenchmark.decompressBiggerFile                          N/A             xz  thrpt  100   1,766 ±  0,023  ops/s
 DecompressionBenchmark.decompressBiggerFile                          N/A           lzma  thrpt  100   1,007 ±  0,015  ops/s
 DecompressionBenchmark.decompressBiggerFile                          N/A        deflate  thrpt  100   7,930 ±  0,097  ops/s
+DecompressionBenchmark.decompressBiggerFile                          N/A     lz4-framed  thrpt  100   8,807 ±  0,139  ops/s
 DecompressionBenchmark.decompressBiggerFile                          N/A  snappy-framed  thrpt  100   8,455 ±  0,115  ops/s
 lz4.BlockLZ4DecompressionBenchmark.decompressBiggerFile              N/A            N/A  thrpt  100  13,248 ±  0,227  ops/s
 snappy.RawSnappyDecompressionBenchmark.decompressBiggerFile          N/A            N/A  thrpt  100  11,510 ±  0,287  ops/s
