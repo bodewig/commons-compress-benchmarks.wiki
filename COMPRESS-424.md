@@ -18,3 +18,11 @@ Benchmark                                    (format)   Mode  Cnt     Score    E
 DecompressionBenchmark.decompressBiggerFile     bzip2  thrpt  100     1.248 ±  0.029  ops/s
 DecompressionBenchmark.decompressSmallFile      bzip2  thrpt  100  8750.789 ± 44.909  ops/s
 ```
+
+Result for commit [0c75ccec](https://github.com/apache/commons-compress/blob/0c75ccec267ce902ff36278ba928b4573f4fb937/src/main/java/org/apache/commons/compress/compressors/bzip2/BZip2CompressorInputStream.java)
+
+```
+Benchmark                                    (format)   Mode  Cnt     Score    Error  Units
+DecompressionBenchmark.decompressBiggerFile     bzip2  thrpt  100     1.242 ±  0.027  ops/s
+DecompressionBenchmark.decompressSmallFile      bzip2  thrpt  100  8596.558 ± 84.216  ops/s
+```
