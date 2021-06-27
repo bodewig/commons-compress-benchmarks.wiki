@@ -55,3 +55,19 @@ UnarchivingBenchmark.unarchiveSmallFile                         7z  thrpt   25  
 UnarchivingBenchmark.unarchiveSomeSmallFiles                    7z  thrpt   25  2534,367 ± 138,533  ops/s
 UnarchivingBenchmark.unarchiveSomeSmallFilesMetaDataOnly        7z  thrpt   25  2917,551 ±  78,388  ops/s
 ```
+
+Commit :
+
+```
+Benchmark                                                 (format)   Mode  Cnt     Score     Error  Units
+UnarchivingBenchmark.unarchiveBiggerFile                        7z  thrpt   25     2,179 ±   0,060  ops/s
+UnarchivingBenchmark.unarchiveManySmallFiles                    7z  thrpt   25   335,068 ±  17,502  ops/s
+UnarchivingBenchmark.unarchiveManySmallFilesMetaDataOnly        7z  thrpt   25   377,475 ±   5,484  ops/s
+UnarchivingBenchmark.unarchiveSmallFile                         7z  thrpt   25  2749,440 ±  48,986  ops/s
+UnarchivingBenchmark.unarchiveSomeSmallFiles                    7z  thrpt   25  2474,742 ± 115,965  ops/s
+UnarchivingBenchmark.unarchiveSomeSmallFilesMetaDataOnly        7z  thrpt   25  2826,266 ±  90,132  ops/s
+```
+
+Conclusion:
+
+as expected the impact is a lot smaller if there are only 100 entries.
