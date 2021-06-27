@@ -16,9 +16,14 @@ UnarchivingBenchmark.unarchiveSmallFile                         7z  thrpt   25  
 
 I must admit I expected reading the entries to have a bigger impact :-)
 
-Result for Commons Compress 1.19
+Result for Commons Compress 1.20
 
 ```
+Benchmark                                                 (format)   Mode  Cnt     Score     Error  Units
+UnarchivingBenchmark.archiveBiggerFile                          7z  thrpt   25     2,226 ±   0,041  ops/s
+UnarchivingBenchmark.unarchiveManySmallFiles                    7z  thrpt   25   424,671 ±   7,085  ops/s
+UnarchivingBenchmark.unarchiveManySmallFilesMetaDataOnly        7z  thrpt   25   540,630 ±  11,525  ops/s
+UnarchivingBenchmark.unarchiveSmallFile                         7z  thrpt   25  2645,689 ± 111,662  ops/s
 ```
 
 Result for commit [ae2b27c](https://github.com/apache/commons-compress/commit/ae2b27cc011f47f0289cb24a11f2d4f1db711f8a)
@@ -33,3 +38,4 @@ UnarchivingBenchmark.unarchiveSmallFile                         7z  thrpt   25  
 
 Conclusion:
 
+While current master seems to be faster in the case of an archive with a single entry, we seem to take a 30% performance hit when parsing a file with many entries.
