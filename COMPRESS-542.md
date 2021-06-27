@@ -4,7 +4,7 @@ microbenchmarking the overhead of sanity checking a few things before accepting 
 java -jar target/benchmarks.jar UnarchivingBenchmark -pformat=7z
 ```
 
-Result for Commons Compress 1.20
+Result for Commons Compress 1.19
 
 ```
 Benchmark                                                 (format)   Mode  Cnt     Score     Error  Units
@@ -16,6 +16,11 @@ UnarchivingBenchmark.unarchiveSmallFile                         7z  thrpt   25  
 
 I must admit I expected reading the entries to have a bigger impact :-)
 
+Result for Commons Compress 1.19
+
+```
+```
+
 Result for commit [ae2b27c](https://github.com/apache/commons-compress/commit/ae2b27cc011f47f0289cb24a11f2d4f1db711f8a)
 
 ```
@@ -25,3 +30,6 @@ UnarchivingBenchmark.unarchiveManySmallFiles                    7z  thrpt   25  
 UnarchivingBenchmark.unarchiveManySmallFilesMetaDataOnly        7z  thrpt   25   367,456 ± 11,419  ops/s
 UnarchivingBenchmark.unarchiveSmallFile                         7z  thrpt   25  2718,670 ± 27,811  ops/s
 ```
+
+Conclusion:
+
