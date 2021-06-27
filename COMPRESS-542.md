@@ -36,6 +36,10 @@ UnarchivingBenchmark.unarchiveManySmallFilesMetaDataOnly        7z  thrpt   25  
 UnarchivingBenchmark.unarchiveSmallFile                         7z  thrpt   25  2718,670 ± 27,811  ops/s
 ```
 
-Conclusion:
+Intermediate Conclusion:
 
 While current master seems to be faster in the case of an archive with a single entry, we seem to take a 30% performance hit when parsing a file with many entries.
+
+The I realized I might run into dead-code elimination. And that I should also measure with a more typical number of entries, say 100 rather than 10000. So I reran the test (and skipped 1.19 as the numbers were not that different from 1.20).
+
+Also I realized I might win a few instructions be reducing checks that would now be performed twice - once during sanitization and once while reading the metadata, which lead to commit [c24ac00](https://github.com/apache/commons-compress/commit/c24ac00)
